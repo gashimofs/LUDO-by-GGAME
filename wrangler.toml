@@ -1,0 +1,12 @@
+name = "ludo-online-server"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[durable_objects]
+bindings = [
+  { name = "LUDO_ROOM", class_name = "LudoRoom" }
+]
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["LudoRoom"]
